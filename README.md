@@ -1,7 +1,7 @@
 # 🌐 Personal Portfolio Website  
 ## 📌 Project Overview
 
-This project was developed as **Task 1** of my internship at **Synent Technology** in the **Web Development** domain.
+This project was developed in the **Web Development** domain.
 
 The objective of this task was to design and develop a **responsive personal portfolio website** that showcases my profile, educational background, technical skills, projects, certifications, achievements, and contact information.
 
